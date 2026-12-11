@@ -139,8 +139,8 @@ timeline
         Jul 9, 2026 : Inception (125/100) & Circle Complete 🎯
     section Circle 6 🌟
         Jul 10, 2026 : ⭐ Exam Rank 06 (100/100)
-        Dec 2026 : Ft_transcendence (123/100)
-        Dec 2026 : Ft_resume (125/100) & Circle Complete 🎯
+        Dec 9, 2026 : Ft_transcendence (123/100)
+        Dec 10, 2026 : Ft_resume (125/100) & Circle Complete 🎯
 ```
 
 <img src=".assets/divider.png" width="100%" alt="" />
