@@ -8,14 +8,14 @@
   <p>
     <a href="https://42lausanne.ch"><img src="https://img.shields.io/badge/42-Lausanne-000000?style=for-the-badge&logo=42&logoColor=white" alt="42 Lausanne" /></a>
     <img src="https://img.shields.io/badge/%20Started%20October%201st%202024-000000.svg?style=for-the-badge&logo=42&logoColor=white&labelColor=00BABC" alt="Started October 1st 2024" />
-    <img src="https://img.shields.io/badge/subjects-14-5ec8c5?style=for-the-badge" alt="14 subjects" />
+    <img src="https://img.shields.io/badge/subjects-16-5ec8c5?style=for-the-badge" alt="16 subjects" />
   </p>
 
   <p>
     <img src="https://img.shields.io/badge/-Overview-2b3137?style=flat-square" alt="Overview" />
     <img src="https://img.shields.io/badge/-The%20Circles-2b3137?style=flat-square" alt="The Circles" />
     <img src="https://img.shields.io/badge/-Progress-2b3137?style=flat-square" alt="Progress" />
-    <img src="https://img.shields.io/badge/-Currently-2b3137?style=flat-square" alt="Currently" />
+    <img src="https://img.shields.io/badge/-Latest-2b3137?style=flat-square" alt="Latest" />
     <img src="https://img.shields.io/badge/-Tech%20Stack-2b3137?style=flat-square" alt="Tech Stack" />
   </p>
 </div>
@@ -48,7 +48,7 @@
 | 3 | Philosophers, Minishell | ✅ |
 | 4 | Net_practice, Cub3D, CPP00-04 | ✅ |
 | 5 | CPP05-09, Webserv, Inception | ✅ |
-| 6 | Ft_transcendence | 🚧 |
+| 6 | Ft_transcendence, Ft_resume | ✅ |
 
 </div>
 
@@ -96,6 +96,8 @@
 
 <tr><td colspan="3" align="right"><img src=".assets/badges/circle6.png" height="26" alt="Circle 6" /></td></tr>
 <tr><td align="center"><a href="/EXAMS/EXAM_RANK_06/"><img src=".assets/Bands/Bandeau_examrank06.jpg" width="150px"/></a></td><td>Supervised exam gating access to the final Common Core project</td><td align="center"><img src=".assets/NOTES/100.png" width="80px"/></td></tr>
+<tr><td align="center"><a href="https://github.com/Nesplee/FT_TRANSCENDENCE#readme"><img src=".assets/Bands/Bandeau_fttranscendence.jpg" width="150px"/></a></td><td>Team-built full-stack web platform around a real-time co-op action game: accounts, friends, chat, server-authoritative gameplay, HTTPS behind NGINX</td><td align="center"><img src=".assets/NOTES/123.png" width="80px"/></td></tr>
+<tr><td align="center"><a href="https://github.com/Nesplee/FT_RESUME#readme"><img src=".assets/Bands/Bandeau_ftresume.jpg" width="150px"/></a></td><td>Professional resume project: a LaTeX CV and an online presence, built to be shown to recruiters</td><td align="center"><img src=".assets/NOTES/125.png" width="80px"/></td></tr>
 </table>
 
 <img src=".assets/divider.png" width="100%" alt="" />
@@ -137,16 +139,18 @@ timeline
         Jul 9, 2026 : Inception (125/100) & Circle Complete 🎯
     section Circle 6 🌟
         Jul 10, 2026 : ⭐ Exam Rank 06 (100/100)
+        Dec 2026 : Ft_transcendence (123/100)
+        Dec 2026 : Ft_resume (125/100) & Circle Complete 🎯
 ```
 
 <img src=".assets/divider.png" width="100%" alt="" />
 
 <a name="currently"></a>
-<h2 align="center">Currently Working On</h2>
+<h2 align="center">Latest Project</h2>
 
 <div align="center">
 
-![Progress](https://img.shields.io/badge/Ft_Transcendence-In%20Progress-blue?style=flat-square&logo=42)
+![Progress](https://img.shields.io/badge/Ft_Transcendence-123%2F100-success?style=flat-square&logo=42)
 
 <sup><i>The final Common Core project.</i></sup>
 
